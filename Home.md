@@ -48,8 +48,8 @@ The process for CI/CD is:
 
 ### Code
 
-The pipeline workflow file can be found at [main_swansong-api.yml](https://github.com/HammerheadShark666/swansong-api/blob/main/.github/workflows/main_swansong-api.yml)
-
+The pipeline workflow file can be found at [main_swansong-api.yml](https://github.com/HammerheadShark666/swansong-api/blob/main/.github/workflows/main_prod-ap-swansong-api.yml)
+ 
 ### Testing
 
 Within the CI/CD workflow, unit tests in the **SwanSong.xUnit.Test** are run, as are Postman Api Platform tests via 

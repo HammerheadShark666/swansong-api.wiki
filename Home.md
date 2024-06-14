@@ -1,8 +1,8 @@
-### SwanSong Api (.Net 6)
+### SwanSong Api (.Net 8)
 
 The SwanSong Api is a sample project to demonstrate a .NET.
 
-The solution has been created in .Net 6 with an Sql Server database.
+The solution has been created in .Net 8 with an Sql Server database.
 
 The SwanSong Api allows users to manage data about musical artists and albums via api endpoints.
   

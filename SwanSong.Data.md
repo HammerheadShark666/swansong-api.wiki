@@ -22,4 +22,4 @@ The database is an Azure Sql database, built through the code first approach. Th
 
 ### Code
 
-The code for **SwanSong.Data** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Data)
+The code for **SwanSong.Data** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Data)

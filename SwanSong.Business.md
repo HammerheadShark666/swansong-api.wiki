@@ -31,4 +31,4 @@ The validators contains rule sets for:
 
 ### Code
 
-The code for **SwanSong.Business** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Business)
+The code for **SwanSong.Business** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Business)

@@ -7,4 +7,4 @@ to delete a blob from an Azure storage container using the **Azure.Storage.Blobs
 
 ### Code
 
-The code for **SwanSong.Azure** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Azure)
+The code for **SwanSong.Azure** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Azure)

@@ -41,5 +41,5 @@ Helper for sending an email via third party provider SendGrid.
 
 ### Code
 
-The code for **SwanSong.Helper** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Helper)
+The code for **SwanSong.Helper** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Helper)
 

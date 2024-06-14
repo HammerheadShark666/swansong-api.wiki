@@ -67,7 +67,3 @@ The Postman test collection can be found at [Tests](https://github.com/Hammerhea
 
 <img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/b85a5124-5189-4d6c-864e-c295729de966" width="400"/>
 
-**Postman Tests**
-
-<img src="https://github.com/HammerheadShark666/swansong-backend/assets/103519731/d808426f-2bd2-4dc4-9272-7708d35f4d25" width="700"/>
- 

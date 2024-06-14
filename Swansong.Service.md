@@ -26,4 +26,4 @@ When adding, editing or deleting domain objects, a data transfer object is passe
 
 ### Code
 
-The code for **SwanSong.Service** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Service)
+The code for **SwanSong.Service** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Service)

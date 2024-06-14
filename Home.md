@@ -56,7 +56,7 @@ Within the CI/CD workflow, unit tests in the **SwanSong.xUnit.Test** are run, as
 [newman](https://www.npmjs.com/package/newman) utility.
  
 The Postman test collection can be found at [Tests](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection.json) and the environment variables at 
-[SwanSongV1_postman_collection_env.json](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection_env.json)
+[Environment](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection_env.json)
  
 
 ### Completed Pipeline Workflow

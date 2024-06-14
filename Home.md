@@ -59,9 +59,9 @@ The Postman test collection can be found at [Tests](https://github.com/Hammerhea
 
 ### Completed Pipeline Workflow
 
-**Build**
+**Build** 
 
-<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/79d04797-3153-40a9-a0b1-7c1506dfeed5" width="400"/>  
+<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/80824994-560c-4ed3-99af-ed5625d15f78" width="400"/>  
 
 **Deploy** 
 

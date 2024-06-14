@@ -26,4 +26,4 @@ The project uses jwt tokens for authorisation of endpoints.
 
 ### Code
 
-The code for **SwanSong.Api** can be found at [code](https://github.com/HammerheadShark666/swansong-backend/tree/main/SwanSong.Api)
+The code for **SwanSong.Api** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Api)

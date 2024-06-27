@@ -20,9 +20,7 @@ The following services are in the project.
 * ResetPasswordService
 * SongService
 * StudioService
-
-When adding, editing or deleting domain objects, a data transfer object is passed into the appropriate function, this is then converted to the domain object via AutoMapper. Business rules are then applied to the domain object. If the domain object is valid then it can be saved/deleted.
-
+ 
 ### Code
 
 The code for **SwanSong.Service** can be found at [code](https://github.com/HammerheadShark666/swansong-api/tree/main/SwanSong.Service)

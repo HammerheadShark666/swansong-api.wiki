@@ -5,12 +5,12 @@ The **SwanSong.Data** project contains the repository classes. The repository cl
 The following repositories are in the project.
 
 * AccountRepository
-* AlbumSongRepository
 * AlbumRepository
+* AlbumSongRepository
 * ArtistRepository
+* BaseRepository
 * BirthPlaceRepository
 * CountryRepository
-* BaseRepository
 * MemberRepository
 * RecordLabelRepository
 * SongRepository

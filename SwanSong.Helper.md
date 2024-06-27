@@ -45,11 +45,7 @@ Helper functions for data paging functionality.
 
 ### PhotoHelper
 
-Helper for photos.
- 
-### SendGridEmailHelper
-
-Helper for sending an email via third party provider SendGrid.
+Helper for photos. 
 
 ### SmtpHelper
 

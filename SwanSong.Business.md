@@ -24,10 +24,7 @@ The following validators are in the project.
 
 The validators contains rule sets for:
 
-* BeforeSave
-* AfterSave
-* BeforeDelete
-* AfterDelete
+* BeforeSave 
 
 ### Code
 

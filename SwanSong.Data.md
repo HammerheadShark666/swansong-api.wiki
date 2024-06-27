@@ -13,6 +13,7 @@ The following repositories are in the project.
 * CountryRepository
 * MemberRepository
 * RecordLabelRepository
+* RefreshTokenRepository
 * SongRepository
 * StudioRepository
 

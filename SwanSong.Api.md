@@ -20,9 +20,12 @@ The following controllers are present in the project.
 
 The actions in the controllers are called asynchronously.
 
-When adding, editing or deleting domain objects, a data transfer object is received by the action, this is then converted to the domain object via AutoMapper. Business rules are then applied to the domain object. If the domain object is valid then it is passed to the service method to be
+When adding a record, a data transfer object is received by the action, this is then converted to the domain object via AutoMapper. Business rules are then applied to the domain object. If the domain object is valid then it is passed to the service method to be
 saved/deleted.
 
+When editing a record, a data transfer object is received by the action, the current record is obtained from the database and updated with the dto. Business rules are then applied to the current record domain object. If the domain object is valid then it is passed to the service method to be
+saved.
+ 
 Errors are handled by the ErrorHandlerMiddleware.
 
 The project uses jwt tokens for authorisation of endpoints.

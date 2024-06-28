@@ -10,9 +10,8 @@
 <img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/d147a3f0-57e3-4cf7-9903-ffef0dbd04f2"/> 
 
  ### Environment Variables
-
-<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/c4e987e4-a43c-4d64-b806-70bd4fcd432a"/> 
-
+<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/3e0c64b2-403b-47f5-acd0-23303aa0d84f"/> 
+ 
 ### Connection String
 <img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/768e68de-29c5-4d10-b31d-ccee3943be55"/> 
 

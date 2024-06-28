@@ -28,11 +28,9 @@ The following libraries are used:
 
 ### Hosting
 
-The Api is hosted on Azure, within an App service. 
+The Api and database are hosted on Azure
 
-The database is an Azure Sql database.
-
-Images are stored in Azure Storage Containers.
+- [Azure Hosting](./AzureHosting) 
 
 ### CI/CD 
 

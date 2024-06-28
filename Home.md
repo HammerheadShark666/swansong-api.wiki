@@ -68,3 +68,8 @@ The Postman test collection can be found at [Collection](https://github.com/Hamm
 
 <img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/b85a5124-5189-4d6c-864e-c295729de966" width="400"/>
 
+** **
+
+<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/f97398a3-c4f7-453c-afd2-e5fb4bc4af24" width="400"/>
+
+

@@ -30,7 +30,7 @@ The following libraries are used:
 
 The Api and database are hosted on Azure
 
-- [Azure Hosting](./AzureHosting) 
+- [Azure Hosting](./Azure Hosting) 
 
 ### CI/CD 
 

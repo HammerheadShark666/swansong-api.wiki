@@ -18,8 +18,7 @@ The pipeline workflow file can be found at [main_prod-ap-swansong-api.yml](https
 
 Within the CI/CD workflow, unit tests in the **SwanSong.xUnit.Test** are run before deployment, and after deployment Postman integration tests are run.
  
-The Postman test collection can be found at [Collection](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection.json) and the environment variables at 
-[Environment](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection_env.json).
+The Postman test collection can be found at [Collection](https://github.com/HammerheadShark666/swansong-api/blob/main/PostmanCollections/SwanSongV1_postman_collection.json).
  
 ### Completed Pipeline Workflow
 

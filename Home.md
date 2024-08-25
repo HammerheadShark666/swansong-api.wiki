@@ -38,4 +38,4 @@ The Api and database are hosted on Azure
 
 ### CI/CD 
 
-- [CICD is done through GitHub and Azure Deployment](./cicd) 
+- [CICD is done through GitHub and Azure Deployment](./CICD) 

@@ -23,16 +23,14 @@ The Postman test collection can be found at [Collection](https://github.com/Hamm
  
 ### Completed Pipeline Workflow
 
-**Build** 
+![workflow1](https://github.com/user-attachments/assets/6e9e0add-9a6c-4fbc-9604-c4b5a2c2e700)
 
-<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/80824994-560c-4ed3-99af-ed5625d15f78" width="400"/>  
+**Unit Tests** 
+ 
+![workflow2](https://github.com/user-attachments/assets/410bb8e1-8d99-484c-ab43-3ecaa4770d56)
 
-**Deploy** 
+**Postman Integration Tests** 
 
-<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/b85a5124-5189-4d6c-864e-c295729de966" width="400"/>
+![workflow3](https://github.com/user-attachments/assets/e109f2cc-c946-40cb-8dca-d3a1dabfcf2c)
 
-**Automated Api Tests**
-
-<img src="https://github.com/HammerheadShark666/swansong-api/assets/103519731/f97398a3-c4f7-453c-afd2-e5fb4bc4af24" width="400"/>
-
-
+ 

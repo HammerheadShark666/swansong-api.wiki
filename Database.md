@@ -6,7 +6,7 @@ The database is an Sql Server database hosted on Azure and is made via the code 
 
 
 
-<img src="https://github.com/user-attachments/assets/1a8a8cea-a774-4e80-9aac-c472e88e9d91" width="70%"/>  
+<img src="https://github.com/user-attachments/assets/1a8a8cea-a774-4e80-9aac-c472e88e9d91" width="80%"/>  
 
 #### <u>Sql Server Database</u>
 

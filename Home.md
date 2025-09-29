@@ -5,6 +5,8 @@ The SwanSong Api is a sample project to demonstrate a .NET.
 The solution has been created in .Net 8 with an Sql Server database.
 
 The SwanSong Api allows users to manage data about musical artists and albums via api endpoints.
+
+Unit testing and Postman integration testing is used to test the api.
   
 The solutions is made up of the following projects.
 
